@@ -10,7 +10,7 @@ httpx==0.28.1
 # the mitigation for the classic algorithm-confusion forgery.
 pyjwt[crypto]==2.10.1
 pyyaml==6.0.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 # A static ffmpeg binary for the platform pip runs on - the same package on
 # the developer's Windows machine and in the Linux image, and no apt line in
 # the Dockerfile. The creative studio uses it to probe a video and pull the
